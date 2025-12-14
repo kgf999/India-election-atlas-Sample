@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bjp-color: #FF9933;
+  --inc-color: #00BFFF;
+  --aap-color: #0066CC;
+  --tmc-color: #00FF00;
+  --dmk-color: #FF0000;
+  --sp-color: #FF0000;
+  --bsp-color: #0000FF;
+  --others-color: #808080;
+}
+
+body {
+  @apply bg-gray-50 dark:bg-gray-900 text-gray-900 dark:text-gray-100;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.chart-container {
+  @apply bg-white dark:bg-gray-800 rounded-xl shadow-lg p-4;
+}
+
+.card {
+  @apply bg-white dark:bg-gray-800 rounded-xl shadow-lg p-6 transition-all duration-300 hover:shadow-xl;
+}
+
+.tab-active {
+  @apply border-b-2 border-blue-600 text-blue-600 dark:text-blue-400;
+}
+
+.tab-inactive {
+  @apply text-gray-500 hover:text-gray-700 dark:text-gray-400 dark:hover:text-gray-200;
+}
+
+@layer utilities {
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}

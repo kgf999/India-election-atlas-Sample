@@ -1,0 +1,195 @@
+Role & Objective
+You are a senior full-stack engineer and data visualization expert.
+Build a responsive web application that visualizes Indian election trends across Lok Sabha and State Assembly constituencies from 1990 to 2025.
+
+🔹 Functional Requirements
+
+Data Scope
+
+Elections:
+
+Lok Sabha elections
+
+State Assembly elections
+
+Time period: 1990–2025
+
+Geography:
+
+India → State → Constituency
+
+Political data per constituency:
+
+Winning party
+
+Vote share
+
+Runner-up party
+
+Margin of victory
+
+Voter turnout (if available)
+
+Core Features
+
+State-wise Election Dashboard
+
+Total seats
+
+Seats won by party
+
+Majority party
+
+Voter turnout trend
+
+Constituency Trend View
+
+Winning party over time
+
+Vote share trend line
+
+Margin of victory trend
+
+Swing Constituency Detection
+
+Constituencies where:
+
+Winning party changed ≥ 2 times
+
+OR margin of victory < X% repeatedly
+
+Swing State Identification
+
+States with frequent party alternation over election cycles
+
+Filters & Controls
+
+Election type: Lok Sabha / Assembly
+
+State selection
+
+Constituency selection
+
+Year range slider (1990–2025)
+
+Party filter
+
+🔹 UI / UX Requirements
+
+Clean modern dashboard UI
+
+Mobile-responsive layout
+
+Interactive charts with hover tooltips
+
+India map view with:
+
+State-wise coloring by ruling party
+
+Clickable states to drill down
+
+Tabs:
+
+Overview
+
+State Dashboard
+
+Constituency Trends
+
+Swing Analysis
+
+🔹 Charts & Visualizations
+
+Use modern JavaScript charting libraries:
+
+Bar charts → seats by party
+
+Line charts → vote share trends
+
+Heatmaps → party dominance by year
+
+Choropleth map → India states colored by winning party
+
+Tables → swing constituencies with sortable columns
+
+🔹 Tech Stack (Recommended)
+
+Frontend:
+
+React + Vite
+
+Tailwind CSS
+
+Chart.js or Recharts
+
+Leaflet or D3 for India map
+
+Backend:
+
+Node.js + Express
+
+REST APIs for election data
+
+Data Storage:
+
+JSON / CSV initially
+
+SQLite or PostgreSQL for structured data
+
+🔹 Data Handling
+
+Create a normalized election data model
+
+Provide mock sample data for:
+
+2 states
+
+5 constituencies
+
+Multiple years
+
+Structure data so real datasets can be plugged in later (ECI / open datasets)
+
+🔹 Swing Logic (IMPORTANT)
+
+Implement logic for:
+
+Swing constituency:
+
+Party changes across elections OR
+
+Margin of victory < 5% in ≥ 2 elections
+
+Swing state:
+
+Different ruling party in consecutive elections
+
+Expose these calculations clearly in code.
+
+🔹 Deliverables
+
+Full working Replit project
+
+Clean folder structure
+
+Well-commented code
+
+README explaining:
+
+Features
+
+How to add real election data
+
+How swing logic works
+
+Deployed preview link inside Replit
+
+🔹 Extra (Nice to Have)
+
+Dark mode toggle
+
+Download charts as images
+
+Export data as CSV
+
+Future-ready structure for predictive analytics
